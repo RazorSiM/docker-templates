@@ -40,6 +40,11 @@
     </Variable>
     <Variable>
       <Value/>
+      <Name>YOURLS_DB_USER</Name>
+      <Mode/>
+    </Variable>
+    <Variable>
+      <Value/>
       <Name>YOURLS_DB_PASS</Name>
       <Mode/>
     </Variable>
@@ -75,8 +80,9 @@
     </Variable>
   </Environment>
   <Labels/>
-  <Config Name="Container Port" Target="80" Default="8086" Mode="tcp" Description="Container Port: 80" Type="Port" Display="always" Required="true" Mask="false"/>
+  <Config Name="Container Port" Target="8080" Default="8086" Mode="tcp" Description="Container Port: 8080" Type="Port" Display="always" Required="true" Mask="false"/>
   <Config Name="MariaDB Host and Port" Target="YOURLS_DB_HOST" Default="yourdbhost:3306" Mode="" Description="Container Variable: YOURLS_DB_HOST" Type="Variable" Display="always" Required="true" Mask="false"/>
+  <Config Name="YOURLS_DB_USER" Target="YOURLS_DB_USER" Default="yourls" Mode="rw" Description="The username for the YOURLS database connection (must match the database user's credentials)." Type="Variable" Display="always" Required="true" Mask="false"/>
   <Config Name="MariaDB Password" Target="YOURLS_DB_PASS" Default="" Mode="" Description="Container Variable: YOURLS_DB_PASS" Type="Variable" Display="always" Required="true" Mask="true"/>
   <Config Name="url" Target="YOURLS_SITE" Default="https://yourdomainname.something" Mode="" Description="Use a reverse proxy to point to the container host" Type="Variable" Display="always" Required="true" Mask="false"/>
   <Config Name="MariaDB Database Name" Target="YOURLS_DB_NAME" Default="yourls" Mode="" Description="yourls database name. default is 'yourls'" Type="Variable" Display="always" Required="true" Mask="false"/>
