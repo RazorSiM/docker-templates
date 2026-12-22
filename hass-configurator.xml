@@ -14,7 +14,6 @@
   <Category>HomeAutomation:</Category>
   <WebUI>http://[IP]:[PORT:3218]</WebUI>
   <TemplateURL/>
-  <Icon>https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Home_Assistant_Logo.svg/2000px-Home_Assistant_Logo.svg.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
